@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ARCHITECT.STUDIO | Alexey Volkov</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary-fixed-dim": "#d6d3d6",
+                      "on-tertiary": "#fdf7ff",
+                      "outline": "#757c81",
+                      "surface-container-high": "#e4e9ee",
+                      "surface-container-highest": "#dde3e9",
+                      "primary-fixed": "#d8e2ff",
+                      "primary-fixed-dim": "#c2d4ff",
+                      "surface": "#f9f9fb",
+                      "error-container": "#ff8b9a",
+                      "surface-tint": "#005bc1",
+                      "tertiary-container": "#e7dafc",
+                      "on-error": "#fff7f7",
+                      "surface-bright": "#f9f9fb",
+                      "on-surface-variant": "#596065",
+                      "error": "#9e3f4e",
+                      "on-secondary-fixed-variant": "#5c5b5d",
+                      "on-primary-fixed": "#003d85",
+                      "tertiary-dim": "#584f6a",
+                      "secondary-container": "#e4e2e4",
+                      "error-dim": "#4f0116",
+                      "primary-container": "#d8e2ff",
+                      "primary": "#005bc1",
+                      "surface-dim": "#d3dbe2",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary-container": "#544c67",
+                      "inverse-primary": "#4b8eff",
+                      "secondary-fixed": "#e4e2e4",
+                      "tertiary-fixed-dim": "#d8cced",
+                      "tertiary": "#645b77",
+                      "on-tertiary-fixed": "#423953",
+                      "on-secondary-fixed": "#3f3f41",
+                      "on-error-container": "#782232",
+                      "surface-container-low": "#f2f4f6",
+                      "on-background": "#2d3338",
+                      "primary-dim": "#004faa",
+                      "on-primary-container": "#004ea8",
+                      "on-primary-fixed-variant": "#0058bb",
+                      "on-secondary-container": "#525154",
+                      "on-surface": "#2d3338",
+                      "inverse-on-surface": "#9c9d9f",
+                      "inverse-surface": "#0c0e10",
+                      "surface-container": "#ebeef2",
+                      "tertiary-fixed": "#e7dafc",
+                      "on-secondary": "#fbf8fa",
+                      "secondary": "#5f5f61",
+                      "on-tertiary-fixed-variant": "#5e5571",
+                      "background": "#f9f9fb",
+                      "on-primary": "#f7f7ff",
+                      "secondary-dim": "#535355",
+                      "outline-variant": "#acb3b8",
+                      "surface-variant": "#dde3e9"
+              },
+              "borderRadius": {
+                      "DEFAULT": "1rem",
+                      "lg": "2rem",
+                      "xl": "3rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Manrope"],
+                      "body": ["Inter"],
+                      "label": ["Inter"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/70 dark:bg-slate-950/70 backdrop-blur-xl">
+<nav class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-blue-600 dark:text-blue-400">blur_on</span>
+<span class="text-xl font-extrabold tracking-tighter text-slate-900 dark:text-slate-50">ARCHITECT.STUDIO</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-blue-600 dark:text-blue-400 font-bold border-b-2 border-blue-600 pb-1" href="#work">Work</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 transition-colors" href="#about">About</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 transition-colors" href="#contact">Contact</a>
+</div>
+<button class="p-2 rounded-full hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all duration-300 ease-in-out active:scale-95">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400">dark_mode</span>
+</button>
+</nav>
+</header>
+<main class="pt-32">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-8 mb-32 lg:mb-48">
+<div class="grid lg:grid-cols-12 gap-12 items-end">
+<div class="lg:col-span-8">
+<span class="inline-block text-primary font-label tracking-widest uppercase text-xs mb-6">Digital Curator &amp; Developer</span>
+<h1 class="text-6xl md:text-8xl lg:text-9xl font-extrabold tracking-tighter leading-[0.9] text-on-surface mb-8">
+                        Alexey<br/>Volkov.
+                    </h1>
+<p class="text-xl md:text-2xl text-on-surface-variant max-w-2xl font-body leading-relaxed">
+                        Crafting high-end digital experiences through precision engineering and intentional editorial design.
+                    </p>
+</div>
+<div class="lg:col-span-4 flex lg:justify-end">
+<a class="group relative inline-flex items-center justify-center px-10 py-5 font-bold text-white transition-all duration-200 bg-gradient-to-br from-primary to-primary-dim rounded-full hover:scale-105 active:scale-95 shadow-xl shadow-primary/20" href="#contact">
+                        Get in touch
+                        <span class="material-symbols-outlined ml-2 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Bento Portfolio Grid -->
+<section class="max-w-7xl mx-auto px-8 mb-40" id="work">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<h2 class="text-4xl font-extrabold tracking-tighter">Selected Artifacts</h2>
+<span class="text-on-surface-variant font-label text-sm uppercase tracking-widest">Archive 2024</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Large Card -->
+<div class="md:col-span-8 group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-surface-container-low h-[500px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Abstract 3D flowing silk texture in deep blue and purple hues with cinematic lighting and soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGoxtKeZiWhRZe_3Q-B5_VrijFq2WauyDuyLGu73HXtbVAcwMOAg4rAyZKJhy7BKd32ZrD5G-lOAKnH3vl_44BqEQh5yikOz1kUVEiMK_tWZtg6m1q-vlR9pUyANYONcpDvhVjWh81NWnSAl4xvTNNtRignaYDSs7dVI00xyffD30DH9og1fAWe1qyp7FdQYWRMPtEttMrug2F9Xseh9Xlu4T-pZ4uFvI42JcHRM0ICtc4uzFDwF-hj6-8p7CGtsv6v0ASiW7Fosk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<div class="absolute bottom-8 left-8 text-white translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+<h3 class="text-3xl font-bold mb-2">Lumina OS</h3>
+<p class="text-slate-200 max-w-sm">A conceptual operating system interface built for spatial computing.</p>
+</div>
+</div>
+</div>
+<!-- Tall Card -->
+<div class="md:col-span-4 group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-surface-container-low h-full min-h-[500px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Retro minimalist workstation with clean lines, high-end tech accessories, and soft ambient morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWAcgpeTEyDvIUDH1o2rZlB_ooy4rYV9ctAljjo41mu108sGXCws_kLwwLnsh6DKZCVEpDx0IydP8P4sNKS8hXMt-4ocJTE4PW2Rrj1N52dpYJJyRkWLFig17ZKoR_CbNl7c2wOuI7WZEMao-Kb8p1Bp8gNTer60kf3YQfYEuaJ-E99Nce--Rjgzm7gDxmQy-7_cqBQmLcQF_1pdmg3PHSoP7vLd_d5Gjn8VGuTsLZEsndk8yrXOQzX25g6lt9VCOr5is2XBfZ4EY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<div class="absolute bottom-8 left-8 text-white translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+<h3 class="text-2xl font-bold mb-2">Curator</h3>
+<p class="text-slate-200">E-commerce for high-end objects.</p>
+</div>
+</div>
+</div>
+<!-- Small Card -->
+<div class="md:col-span-4 group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-surface-container-low h-[350px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Clean lines of code on a high-resolution display with a soft blue neon glow and blurred background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChzK4PtMioW1o0XL6aXr12ptlGc7IuhJV5KKWqz5iHuHU7nG_WvB-J9K14GkJn4WvFJ2sKYN5PjUNznr5OhWMznrAD0oH5xfKvnEZvAtsf72TBHstUakCMDvdc0m-3vmT6VI0jaUf2mF5spfcpcsyTq0zUe--4RjVw4Qn9PysLBDWqoxIGtB_Hb9c6vUBWCLB_Z9hcN0Rh62WmJeHsjizq6Dq-j78jSvH4PgVsMjyK4Xdj74F-NvdGG3U0ivhFT4CTr7vFTm9yafY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<div class="absolute bottom-8 left-8 text-white translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+<h3 class="text-2xl font-bold mb-2">Nexus API</h3>
+<p class="text-slate-200">Real-time data visualization tool.</p>
+</div>
+</div>
+</div>
+<!-- Horizontal Card -->
+<div class="md:col-span-8 group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-surface-container-low h-[350px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Digital representation of a global network with glowing nodes and flowing data lines over dark blue background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDn8LKEZ0M8Kc1rmEav0JdkmGOKuxQ0XTra3pWcdtLdla1iB5BXauqpOCt6nxkvDgNpXhpBMxNGaFVQZgD89FZb89xKEeq-uDxYRE-T6gm0_sZim84dFK_uFoIUsMIw2lWIrMo2nnLZvX3aQnx901myFfv1jhTmoTzTGIfBenv2883eqdiRCG0H8ZQdE6qrAETHNS6kWEYgr3ikKp8c77oOj2MWDsHBGiZUJVWJ1czkMn_QpIbopaT9glPt2W383FiYHsBbP052WzY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<div class="absolute bottom-8 left-8 text-white translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+<h3 class="text-3xl font-bold mb-2">Atmosphere</h3>
+<p class="text-slate-200">A global weather forecasting engine powered by AI.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About & Skills Section (Asymmetric) -->
+<section class="bg-surface-container-low py-32 rounded-t-[3rem]" id="about">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid lg:grid-cols-12 gap-16 items-start">
+<div class="lg:col-span-5">
+<h2 class="text-5xl font-extrabold tracking-tighter mb-8 leading-tight">I bridge the gap between aesthetics and performance.</h2>
+<div class="space-y-6 text-on-surface-variant text-lg leading-relaxed">
+<p>My approach is rooted in the philosophy of "The Digital Curator." I believe that every pixel should serve a purpose and every interaction should feel natural.</p>
+<p>With half a decade of experience in frontend engineering and brand identity, I help startups build products that don't just work—they resonate.</p>
+</div>
+</div>
+<div class="lg:col-span-6 lg:offset-1 grid grid-cols-2 gap-4">
+<!-- Skill Cards -->
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col gap-4 border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary text-3xl">terminal</span>
+<span class="font-bold text-xl">React / Next.js</span>
+<p class="text-sm text-on-surface-variant">Building scalable architecture for modern web apps.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col gap-4 border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary text-3xl">palette</span>
+<span class="font-bold text-xl">Tailwind CSS</span>
+<p class="text-sm text-on-surface-variant">Creating design systems with atomic precision.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col gap-4 border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary text-3xl">code_blocks</span>
+<span class="font-bold text-xl">TypeScript</span>
+<p class="text-sm text-on-surface-variant">Ensuring type-safety and robust code quality.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col gap-4 border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary text-3xl">auto_fix_high</span>
+<span class="font-bold text-xl">Framer Motion</span>
+<p class="text-sm text-on-surface-variant">Crafting smooth, cinematic web animations.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="max-w-7xl mx-auto px-8 py-40" id="contact">
+<div class="text-center">
+<h2 class="text-5xl md:text-7xl font-extrabold tracking-tighter mb-12">Let's create something<br/><span class="text-primary italic">unforgettable.</span></h2>
+<div class="flex flex-col md:flex-row justify-center items-center gap-12">
+<a class="group" href="mailto:hello@alexey.volkov">
+<span class="font-label text-xs uppercase tracking-widest block mb-2 text-on-surface-variant">Email Me</span>
+<span class="text-2xl md:text-3xl font-bold border-b-2 border-transparent group-hover:border-primary transition-all">hello@volkov.design</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-[3rem] mt-20 bg-slate-100 dark:bg-slate-900">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto px-12 py-16">
+<div class="mb-8 md:mb-0">
+<p class="text-lg font-bold text-slate-900 dark:text-slate-50 mb-2">ARCHITECT.STUDIO</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">© 2024 Digital Curator. Built with precision.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-slate-500 dark:text-slate-400 font-semibold tracking-widest text-xs uppercase hover:translate-y-[-2px] hover:text-blue-600 dark:hover:text-blue-400 transition-all" href="#">GitHub</a>
+<a class="text-slate-500 dark:text-slate-400 font-semibold tracking-widest text-xs uppercase hover:translate-y-[-2px] hover:text-blue-600 dark:hover:text-blue-400 transition-all" href="#">LinkedIn</a>
+<a class="text-slate-500 dark:text-slate-400 font-semibold tracking-widest text-xs uppercase hover:translate-y-[-2px] hover:text-blue-600 dark:hover:text-blue-400 transition-all" href="#">Telegram</a>
+</div>
+</div>
+</footer>
+</body></html>
